@@ -24,6 +24,29 @@
     .timeline{display:grid;gap:16px}.role{border-left:3px solid var(--accent);padding:2px 0 4px 18px}.date{font-size:.88rem;color:var(--accent);font-weight:700}
     .skill-group h3{color:var(--accent)}.project-meta{font-size:.9rem;color:var(--muted)}footer{padding:28px 0;color:var(--muted);text-align:center}
     .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.contact-item{padding:16px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+    .hero-layout{
+  display:flex;
+  align-items:center;
+  gap:40px;
+}
+.profile-photo{
+  width:220px;
+  height:220px;
+  object-fit:cover;
+  border-radius:50%;
+  border:4px solid var(--accent);
+  flex-shrink:0;
+}
+@media(max-width:720px){
+  .hero-layout{
+    flex-direction:column-reverse;
+    align-items:flex-start;
+  }
+  .profile-photo{
+    width:170px;
+    height:170px;
+  }
+}
     @media(max-width:720px){nav{align-items:flex-start;flex-direction:column}nav ul{gap:10px 14px}.hero{padding:58px 0 48px}section{padding:45px 0}}
   </style>
 </head>
@@ -37,13 +60,26 @@
 </nav></div></header>
 
 <main>
-<section class="hero" id="home"><div class="wrap">
-  <div class="eyebrow">Technology · Networking · Web Development</div>
-  <h1>Priscilla Malunga</h1>
-  <h2>Network &amp; IT Support Specialist | Web Developer</h2>
-  <p>I help people and organizations with practical IT support, network administration, telecommunications technology, and web-based solutions. I bring an adaptable, hands-on approach to troubleshooting and technical projects.</p>
-  <div class="actions"><a class="btn" href="#projects">Explore my work</a><a class="btn secondary" href="#contact">Contact me</a></div>
-</div></section>
+<section class="hero" id="home">
+  <div class="wrap hero-layout">
+    <div>
+      <div class="eyebrow">Technology · Networking · Web Development</div>
+      <h1>Priscilla Malunga</h1>
+      <h2>Network &amp; IT Support Specialist | Web Developer</h2>
+      <p>I help people and organizations with practical IT support, network administration, telecommunications technology, and web-based solutions. I bring an adaptable, hands-on approach to troubleshooting and technical projects.</p>
+      <div class="actions">
+        <a class="btn" href="#projects">Explore my work</a>
+        <a class="btn secondary" href="#contact">Contact me</a>
+      </div>
+    </div>
+
+    <img
+      src="pris.jpeg"
+      alt="Priscilla Malunga"
+      class="profile-photo"
+    >
+  </div>
+</section>
 
 <section id="about"><div class="wrap">
   <h2>About Me</h2>
